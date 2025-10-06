@@ -1,0 +1,33 @@
+h1 {
+	color: red;
+	text-align: center;
+}
+
+h5 {
+	text-align: center;
+
+}
+
+body {
+	background-color: blue;
+}
+
+div {
+	display: flex;
+	background-color: yellow;
+	width: 1000px;
+	margin: 0 auto;
+	padding: 20px;
+	border-radius: 12px;
+	font-family: Abadi", Arial, sans-serif;
+
+}
+
+button {
+	display: block;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 35px;
+	background-color: pink;
+	cursor: pointer;
+}
